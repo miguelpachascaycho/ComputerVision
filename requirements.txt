@@ -1,0 +1,7 @@
+ultralytics
+yt-dlp
+opencv-python
+numpy
+# NOTA: Para instalar PyTorch con soporte para GPU (CUDA) en Windows,
+# ejecuta el siguiente comando en lugar de ponerlo aquí directamente:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
